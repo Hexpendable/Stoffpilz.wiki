@@ -1,4 +1,5 @@
 == Datensicherung ==
+* Live- und ggf. Test-Shop ''offline'' setzen (Gambio Admin Bereich)
 * Live Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
 * Shopdaten im Control Panel sichern (dauert. ca 1h)
 
