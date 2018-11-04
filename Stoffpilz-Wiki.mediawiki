@@ -3,7 +3,7 @@
 '''03.11.2018'''
 * [[Datensicherung und Restore|Datensicherung]] Live-Shop und Datenbank (Hostpoing Control-Panel & PHPmyAdmin)  
 * [[Datensicherung und Restore|Restore]] Test-Shop in Subdirectory www/test/stoffpilz.ch kopiert (inkl. Datenbank)
-* Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix #TEST)  
+* Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix ''#TEST'')  
 
 '''04.11.2018'''  
 * Update auf Testshop durchgeführt gemäss Installationshandbuch
