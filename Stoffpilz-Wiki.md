@@ -1,9 +1,9 @@
 ## Change-Log
 
 **03.11.2018**
-* Datensicherung Live-Shop und Datenbank direkt im Hostpoing Control-Panel  
+* [Datensicherung] Live-Shop und Datenbank direkt im Hostpoing Control-Panel  
 * Live-Shop in Subdirectory www/test/stoffpilz.ch kopiert (inkl. Datenbank)
-* Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Prefix #TEST)  
+* Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix #TEST)  
 
 **04.11.2018**  
 * Update auf Testshop durchgeführt gemäss Installationshandbuch
