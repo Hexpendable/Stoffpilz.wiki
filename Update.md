@@ -1,4 +1,4 @@
-Sämtliche hier beschriebenen Arbeiten und Befehle werden in eines Linux Konsole (bash) ausgeführt. 
+Sämtliche hier beschriebenen Arbeiten und Befehle werden in einem Linux Terminal (bash) ausgeführt. 
 
 * Download Installationspaket
 * Installationspaket entpacken
