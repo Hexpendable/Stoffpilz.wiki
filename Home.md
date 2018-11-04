@@ -1,1 +1,1 @@
-# Welcome to the Stoffpilz wiki!
+Welcome to the Stoffpilz wiki!
