@@ -1,0 +1,7 @@
+== Datensicherung ==
+* Datenbank mit PHPmyAdmin exportieren
+* Shopdaten im Control Panel sichern (dauert. ca 1h)
+
+=== Alternative mittels SSH-Terminal (PUTTY) ===
+* Im Verzeichnis <code>www/</code>: >> <code>tar cvzf Archiv.tar.gz stoffpilz.ch</code>
+* Archiv.tar.gz downloaden oder in Verzeichnis <code>www/test/</code> verschieben.
