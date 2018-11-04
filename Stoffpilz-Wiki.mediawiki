@@ -7,6 +7,6 @@
 
 '''04.11.2018'''  
 * Update auf Testshop durchgeführt gemäss Installationshandbuch
-* Offline Seite angepasst (Bilder, link, text) im test- und Live-Shop
+* Offline Seite angepasst (Bilder, Link, Text) im test- und Live-Shop
 * Suche und "über uns" aus Hauptkategorieliste entfernt (Content Manager)
 * Index Seiten (Mitte und unten) mit Inhalt gefüllt --> Einträge im Footer verschwinden
