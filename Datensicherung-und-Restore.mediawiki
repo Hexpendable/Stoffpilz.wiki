@@ -1,5 +1,5 @@
 == Datensicherung ==
-* Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
+* Live Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
 * Shopdaten im Control Panel sichern (dauert. ca 1h)
 
 === Alternative mittels SSH-Terminal (PUTTY) ===
