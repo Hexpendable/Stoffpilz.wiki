@@ -9,6 +9,6 @@
 * Update auf Testshop durchgeführt gemäss Installationshandbuch
 * '''Testshop Version 3.10.1.0''' steht bereit für Anpassungen
 * Offline Seite angepasst (Bilder, Link, Text) im Test- '''''und''''' Live-Shop.
-'''  Ab hier wird nur noch im Testshop geändert !'''
+* '''Ab hier wird nur noch im Testshop geändert !'''
 * Suche und "über uns" aus Hauptkategorieliste entfernt (Content Manager)
 * Index Seiten (Mitte und unten) mit Inhalt gefüllt --> Einträge im Footer verschwinden
