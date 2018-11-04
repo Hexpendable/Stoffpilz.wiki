@@ -15,3 +15,6 @@
 * Testdatenbank leeren oder neu erstellen (gxtest)
 * testdatenbank mit PHPmyAdmin importieren (gesichertes .sql File)
 * Falls Import abbricht: Testdatenbank löschen und Livedatenbank über Control Panel kopieren.
+
+=== Konfigurationsfiles anpassen ===
+* <code>../admin/includes/configure.php</code> und <code>../includes/configure.php</code> anpassen.
