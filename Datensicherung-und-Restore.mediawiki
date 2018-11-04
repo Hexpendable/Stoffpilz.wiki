@@ -1,15 +1,16 @@
 == Datensicherung ==
 * Live- und ggf. Test-Shop ''offline'' setzen (Gambio Admin Bereich)
-* Live Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
-* Shopdaten im Control Panel sichern (dauert. ca 1h)
 
-=== Alternative mittels SSH-Terminal (PUTTY) ===
+=== Datennbank mit PHPmyAdmin sichern ===
+* Live Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
+
+=== Shopdaten mittels SSH-Terminal (PUTTY) sichern ===
 * Im Verzeichnis <code>www/</code>: >> <code>tar cvzf Archiv.tar.gz stoffpilz.ch</code>
 * Archiv.tar.gz downloaden oder in Verzeichnis <code>www/test/</code> verschieben.
 
 == Restore/Kopieren ==
 * Verzeichnis <code>www/test/stoffpilz</code> komplett löschen mit <code>rm -rf stoffpilz.ch</code>
-* Im Verzeichnis <code>www/test</code>: >> <code>tar cxvf Archiv.tar.gz</code>
+* Archiv im Verzeichnis <code>www/test</code> entpacken mit <code>tar cxvf Archiv.tar.gz</code>
 * Cache leeren: >> Skript <code>www/test/cc.sh</code> ausführen.
 * Testdatenbank leeren oder neu erstellen (gxtest)
 * testdatenbank mit PHPmyAdmin importieren (gesichertes .sql File)
