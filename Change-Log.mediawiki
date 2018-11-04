@@ -3,7 +3,7 @@
 * [[Datensicherung und Restore|Datensicherung]] Live-Shop und Datenbank (Hostpoint Control-Panel & PHPmyAdmin)  
 * [[Datensicherung und Restore|Restore]] Shop Daten in Subdirectory <code>www/test/stoffpilz.ch</code>
 * Datenbank von <code>stoffp3_g4mbio</code> nach <code>stoffp3_gxtest</code> kopiert
-* Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix ''#TEST'')  
+* Test-Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix ''#TEST'')  
 * '''Testshop Version 2.4.0.1''' steht bereit für Update
 
 '''04.11.2018'''  
