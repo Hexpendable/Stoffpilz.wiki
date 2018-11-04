@@ -5,7 +5,7 @@
 * '''Testshop Version 2.4.0.1''' steht bereit für Update
 
 '''04.11.2018'''  
-* Update auf Testshop durchgeführt gemäss Installationshandbuch
+* [[Update]] auf Testshop durchgeführt gemäss Installationshandbuch
 * '''Testshop Version 3.10.1.0''' steht bereit für Anpassungen
 * Offline Seite angepasst (Bilder, Link, Text) im Test- '''''und''''' Live-Shop.
 ** '''Ab hier wird nur noch im Testshop geändert !'''
