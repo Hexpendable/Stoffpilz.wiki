@@ -2,6 +2,6 @@
 
 Projekt '' "Migration Gambio Webshop von Version 2.4.0.1 nach 3.10.1.0" ''
 
-* Live Shop: [https://www.stoffpilz.ch]
-* Test Shop: [https://ttt.stoffpilz.ch]
+'''Live Shop:''' [https://www.stoffpilz.ch]
+'''Test Shop:''' [https://ttt.stoffpilz.ch]
 * [[Change Log]] 
