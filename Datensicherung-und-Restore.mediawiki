@@ -12,8 +12,8 @@
 * Verzeichnis <code>www/test/stoffpilz</code> komplett löschen mit <code>rm -rf stoffpilz.ch</code>
 * Archiv im Verzeichnis <code>www/test</code> entpacken mit <code>tar cxvf Archiv.tar.gz</code>
 * Cache leeren: >> Skript <code>www/test/cc.sh</code> ausführen.
-* Testdatenbank leeren oder neu erstellen (gxtest)
-* testdatenbank mit PHPmyAdmin importieren (gesichertes .sql File)
+* Testdatenbank leeren oder neu erstellen (stoffp3_gxtest)
+* Testdatenbank mit PHPmyAdmin importieren (gesichertes .sql File)
 * Falls Import abbricht: Testdatenbank löschen und Livedatenbank über Control Panel kopieren.
 
 === Konfigurationsfiles anpassen ===
