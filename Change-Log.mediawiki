@@ -13,3 +13,15 @@
 ** '''Ab hier wird nur noch im Testshop geändert !'''
 * Suche und "über uns" aus Hauptkategorieliste entfernt (Content Manager)
 * Index Seiten (Mitte und unten) mit Inhalt gefüllt --> Einträge im Footer verschwinden
+
+'''05.11.2018'''
+* Footer Spalte 1 angepasst (Content Manager)
+* Sitemap im Contentmanager ausgeschaltet (de und en)
+* Neue Infoseite "Sitemap" im Content Manager zugefügt
+** Sitemap generieren, konfigurieren und veröffentlichen (Shop Einstellungen / SEO/ Sitemap Generator)
+* Texte in Toolbox angepasst:
+** "Mehr über..." zu "Informationen" geändert
+** Anschliessend auch Cache für Teste leeren
+
+
+
