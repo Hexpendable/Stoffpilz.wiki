@@ -23,5 +23,8 @@
 ** "Mehr über..." zu "Informationen" geändert
 ** Anschliessend auch Cache für Teste leeren
 
+'''06.11.2018'''
+* Support Ticket 100673392 eröffnet
+
 
 
