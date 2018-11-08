@@ -24,7 +24,11 @@
 ** Anschliessend auch Cache für Teste leeren
 
 '''06.11.2018'''
-* Support Ticket 100673392 eröffnet
+* Support Ticket 100673392 eröffnet (Titel für Callback Service ändern)
+** In der DB versteckter HTML Code :-(
+
+'''08.11.2018'''
+* Titel in DB (Tabelle content_manager) von ''Callback Service'' zu ''Persönliche Beratung'' geändert
 
 
 
