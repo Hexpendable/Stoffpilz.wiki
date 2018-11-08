@@ -29,6 +29,7 @@
 
 '''08.11.2018'''
 * Titel in DB (Tabelle content_manager) von ''Callback Service'' zu ''Persönliche Beratung'' geändert.
+* Testshop im Kundenportal erfasst und Zugangsdaten für Support eingetragen.
 
 
 
