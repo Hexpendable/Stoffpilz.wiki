@@ -32,6 +32,6 @@
 * Testshop im Kundenportal erfasst und Zugangsdaten für Support eingetragen.
 
 '''10.11.2018'''
-* Neues Template mit Namen ''Stoffpilz''erstellt (Boxed Layout)
+* Neues Template mit Namen ''Stoffpilz'' erstellt (Boxed Layout)
 * Textumbrüche verhindern im "Eigenen CSS" in Template "Stoffpilz"
 ** siehe Mail vom 9.11.2018 , 15:21h
