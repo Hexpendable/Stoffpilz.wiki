@@ -40,5 +40,6 @@
 * Eigenes CSS um Klasse ''products-url'' erweitert (siehe 10.11.2018)
 * Alle Fusszeilen angepasst und fertig gestellt inkl. zwei neue Seiten ''Shop'' und ''Team''
 ** Neue Seiten im Content Manager (''Seiten'' --> ''Weitere'') angelegt
-* Usermod: templates/Honeygrid/module/footer-USERMOD.html (Fusszeile mit Copyrights links und rechts)
+* Usermod: templates/Honeygrid/module/footer-USERMOD.html
+** Fusszeile mit Copyright links und Gambio-Verweis rechts
 
