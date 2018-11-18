@@ -35,3 +35,9 @@
 * Neues Template mit Namen ''Stoffpilz'' erstellt (Boxed Layout)
 * Textumbrüche verhindern im "Eigenen CSS" in Template "Stoffpilz"
 ** siehe Mail vom 9.11.2018 , 15:21h
+
+'''18.11.2018'''
+* Eigenes CSS um Klasse ''products-url'' erweitert (siehe 10.11.2018)
+* Alle Fusszeilen angepasst und fertig gestellt inkl. zwei neue Seiten ''Shop'' und 'Team''
+** Neuer Content (Shop, Team) im Content Manager (Seiten --> Weitere) angelegt
+
