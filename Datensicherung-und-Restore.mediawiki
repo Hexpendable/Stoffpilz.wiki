@@ -9,7 +9,7 @@
 * Archiv.tar.gz downloaden oder in Verzeichnis <code>www/test/</code> verschieben.
 
 == Restore ==
-* Verzeichnis <code>www/test/stoffpilz.ch</code> komplett löschen mit <code>rm -rf stoffpilz.ch</code>
+* Verzeichnis <code>www/test/stoffpilz.ch</code> komplett löschen mit <code>rm -rf stoffpilz.ch</code> (ohne / am Schluss)
 * Archiv im Verzeichnis <code>www/test</code> entpacken mit <code>tar xvzf Archiv.tar.gz</code>
 * Cache leeren: >> Skript <code>www/test/cc.sh</code> ausführen.
 * Testdatenbank leeren oder neu erstellen (stoffp3_gxtest)
