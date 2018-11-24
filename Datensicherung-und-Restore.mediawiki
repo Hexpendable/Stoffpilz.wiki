@@ -14,7 +14,7 @@
 * Cache leeren: >> Skript <code>www/test/cc.sh</code> ausführen.
 * Testdatenbank leeren oder neu erstellen (stoffp3_gxtest)
 * Testdatenbank mit PHPmyAdmin importieren (gesichertes .sql File)
-* Falls Import abbricht: Testdatenbank löschen und Livedatenbank über phpMyAdmin (Operationen) kopieren.
+* Falls Import abbricht: Testdatenbank löschen und Livedatenbank über phpMyAdmin kopieren (Operationen) .
 
 === Konfigurationsfiles anpassen ===
 * <code>../admin/includes/configure.php</code> und <code>../includes/configure.php</code> anpassen.
