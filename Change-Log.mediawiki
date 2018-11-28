@@ -18,6 +18,7 @@
 * Footer Spalte 1 angepasst (Content Manager)
 * Sitemap im Contentmanager ausgeschaltet (de und en)
 * Neue Infoseite "Sitemap" im Content Manager zugefügt
+** Seitenart ''Skriptdatei'' / Datei wählen: ''sitemap.php''
 ** Sitemap generieren, konfigurieren und veröffentlichen (Shop Einstellungen / SEO/ Sitemap Generator)
 * Texte in Toolbox angepasst:
 ** "Mehr über..." zu "Informationen" geändert
