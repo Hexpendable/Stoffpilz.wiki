@@ -46,11 +46,13 @@
 
 '''02.12.2018'''
 * Angabe ''pro Meter'' in Übersichtslisten und Poduktseiten eingefügt.
-** ''snippets/product_info/'' und ''snippets/product_listing/''
+** ''product_info/'' und ''product_listing/''
+** Verzeichnis:  ''GXModules/Stoffpilz/Customized/Shop/Templates/Honeygrid/snippets/''
+
 '''03.12.2018'''
 * system/classes/listing/SpecialsPageContentView.inc.php.php gelöscht
 ** Danach funktioniert auch die Seite ''Specials.php'' wieder
 * Maximum für Sonderangebote in ''Shop-Einstellungen --> Maximum Werte'' auf 12 gesetzt
 ** (Teilbar durch 4, 3, 2 und 1  ergibt immer volle Zeilen)
 * USERMOD ''footer-USEMOD.html'' durch Smarty-Blocks ersetzt
-** Verzeichnis:  ''GXModules/Stoffpilz/Customized/Shop/Templates/Honeygrid/...''
+** Verzeichnis:  ''GXModules/Stoffpilz/Customized/Shop/Templates/Honeygrid/module/''
