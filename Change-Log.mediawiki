@@ -44,3 +44,8 @@
 * Usermod: templates/Honeygrid/module/footer-USERMOD.html
 ** Fusszeile mit Copyright links und Gambio-Verweis rechts
 
+'''03.12.2018'''
+* system/classes/listing/SpecialsPageContentView.inc.php.php gelöscht
+** Danach funktioniert auch die Seite ''Specials.php'' wieder
+* Maximum Wert für Sonderangebote in ''Shpp-Einstellungen --> Maximum Wete'' auf 12 gesetzt
+** (Teilbar durch 4, 3, 2, und 1  ergibt immer volle Zeilen)
