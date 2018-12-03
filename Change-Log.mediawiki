@@ -49,3 +49,4 @@
 ** Danach funktioniert auch die Seite ''Specials.php'' wieder
 * Maximum für Sonderangebote in ''Shop-Einstellungen --> Maximum Werte'' auf 12 gesetzt
 ** (Teilbar durch 4, 3, 2 und 1  ergibt immer volle Zeilen)
+* Sämtliche USERMOD's durch Smarty-Blocks ersetzt im Verzeichnis ''GXModules/Stoffpilz/Customized''
