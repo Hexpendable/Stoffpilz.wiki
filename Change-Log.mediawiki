@@ -44,6 +44,9 @@
 * Usermod: templates/Honeygrid/module/footer-USERMOD.html
 ** Fusszeile mit Copyright links und Gambio-Verweis rechts
 
+'''02.12.2018'''
+* Angabe ''pro Meter'' in Übersichtslisten und Poduktseiten eingefügt.
+** ''snippets/product_info/'' und ''snippets/product_listing/''
 '''03.12.2018'''
 * system/classes/listing/SpecialsPageContentView.inc.php.php gelöscht
 ** Danach funktioniert auch die Seite ''Specials.php'' wieder
