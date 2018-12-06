@@ -56,3 +56,7 @@
 ** (Teilbar durch 4, 3, 2 und 1  ergibt immer volle Zeilen)
 * USERMOD ''footer-USEMOD.html'' durch Smarty-Blocks ersetzt
 ** Verzeichnis:  ''GXModules/Stoffpilz/Customized/Shop/Templates/Honeygrid/module/''
+
+'''06.12.2018'''
+* Sprachcode aus Shop-URL entfernt
+** Shop einstellungen --> SEO --> ''Sprachcode in URLs integrieren'' deaktivieren
