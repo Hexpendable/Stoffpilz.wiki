@@ -59,4 +59,4 @@
 
 '''06.12.2018'''
 * Sprachcode aus Shop-URL entfernt
-** Shop einstellungen --> SEO --> ''Sprachcode in URLs integrieren'' deaktivieren
+** Shop Einstellungen --> SEO --> ''Sprachcode in URLs integrieren''  deaktivieren
