@@ -64,6 +64,6 @@
 '''10.12.2018'''
 * Patch: ''templates/Honeygrid/module/new_products_overview.html''
 ** Patchfile von ''https://tracker.gambio-server.net/issues/59803
-** Patchfile mit vi editieren und Line-Endings entfernen
+** Patchfile mit vi editieren und Line-Endings (''^M'') entfernen
 ** ''patch -b < NewProductsOverviewFix.patch''
 * PHP Version '''7.2''' aktiviert
