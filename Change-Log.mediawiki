@@ -61,6 +61,12 @@
 * Sprachcode aus Shop-URL entfernt
 ** Shop Einstellungen --> SEO --> ''Sprachcode in URLs integrieren''  deaktivieren
 
+'''09.12.2018'''
+* PHP Version '''7.2''' aktiviert
+** ''../products_new.php'' bringt FATAL ERROR
+* PHP Version '''7.1'''' aktiviert
+** ''../products_new.php'' ist OK
+
 '''10.12.2018'''
 * Patch: ''templates/Honeygrid/module/new_products_overview.html''
 ** Patchfile von ''https://tracker.gambio-server.net/issues/59803
