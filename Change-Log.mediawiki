@@ -60,3 +60,9 @@
 '''06.12.2018'''
 * Sprachcode aus Shop-URL entfernt
 ** Shop Einstellungen --> SEO --> ''Sprachcode in URLs integrieren''  deaktivieren
+
+'''10.12.2018'''
+* Patch: ''templates/Honeygrid/module/new_products_overview.html''
+** Patchfile von ''https://tracker.gambio-server.net/issues/59803
+** Patchfile mit vi editieren und Line-Endings entfernen
+** ''patch -b < NewProductsOverviewFix.patch''
