@@ -4,7 +4,7 @@
 * [[Datensicherung und Restore|Restore]] Shop Daten in Subdirectory <code>www/test/stoffpilz.ch</code>
 * Datenbank von <code>stoffp3_g4mbio</code> nach <code>stoffp3_gxtest</code> kopiert
 * Test-Datenbank angepasst (Alle Preise 99.99, Modell-Bezeichnungen mit Präfix ''#TEST'')  
-  update products set products_price = 99.99 where 1
+  update products set products_price = 92.841 where 1   --> (inkl. MWST = 99.99)
   update products set products_model = Concat('TEST#', products_model) where 1
 * '''Testshop Version 2.4.0.1''' steht bereit für Update
 
