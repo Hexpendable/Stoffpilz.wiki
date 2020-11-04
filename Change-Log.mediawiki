@@ -1,5 +1,5 @@
 '''03.11.2018'''
-* Download Installationspaket von [https://www.gambio-support.de] 
+* Download Installationspaket von [https://www.gambio-support.de/de/version-updates/updates] 
 * [[Datensicherung und Restore|Datensicherung]] Live-Shop und Datenbank (Hostpoint Control-Panel & PHPmyAdmin)  
 * [[Datensicherung und Restore|Restore]] Shop Daten in Subdirectory <code>www/test/stoffpilz.ch</code>
 * Datenbank von <code>stoffp3_g4mbio</code> nach <code>stoffp3_gxtest</code> kopiert
