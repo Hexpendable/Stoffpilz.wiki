@@ -24,5 +24,5 @@ Login im Testsystem:<code>ssh ipavixos@waginet.ch</code><br>
 Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 
 ### 7. Sicherung entpacken und DB restoren
-<code>tar xvzf test/Shop.tar.gz</code><br>
+<code>tar xvzf Shop.tar.gz</code><br>
 <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4gxtestDB ipavixos_gambio < ShopDB.sql</code>
