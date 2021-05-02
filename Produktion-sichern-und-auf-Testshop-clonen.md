@@ -1,5 +1,5 @@
 ### 1. Shop(s) offline setzen
-Web-Shop ''offline'' setzen (Gambio Admin Bereich)
+Web-Shop im Gambio Admin Bereich ''offline'' setzen.<br>
 (DB-Updates während Kopiervorgang verhindern)
 
 ### 2. Start SSH-Terminal Verbindung (PUTTY)
