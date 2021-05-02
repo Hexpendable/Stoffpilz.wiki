@@ -25,4 +25,4 @@ Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 
 ### 7. Sicherung entpacken und DB restoren
 <code>tar xvzf Shop.tar.gz</code><br>
-<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4gxtestDB ipavixos_gambio < ShopDB.sql</code>
+<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code>
