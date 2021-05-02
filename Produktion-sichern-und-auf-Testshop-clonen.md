@@ -1,5 +1,5 @@
 ### 1. Shop(s) offline setzen
-* Live- und ggf. Test-Shop ''offline'' setzen (Gambio Admin Bereich)
+Live- und ggf. Test-Shop ''offline'' setzen (Gambio Admin Bereich)
 
 ### 2. Start SSH-Terminal Verbindung (PUTTY)
 <code>ssh stoffp3@stoffpilz.ch</code>
