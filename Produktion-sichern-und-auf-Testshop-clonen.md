@@ -1,4 +1,4 @@
-# Datennbank mit PHPmyAdmin sichern
+# Datenbank mit PHPmyAdmin sichern
 * Live Datenbank mit PHPmyAdmin exportieren und .sql File downloaden
 
 # Shopdaten mittels SSH-Terminal (PUTTY) sichern
