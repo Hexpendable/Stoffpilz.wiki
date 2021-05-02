@@ -1,6 +1,6 @@
 ### 1. Start SSH-Terminal Verbindung (PUTTY)
 <code>ssh stoffp3@stoffpilz.ch</code>
-(Passwort in Dashlane)
+(Passwort in Dashlane)<br>
 Verzeichnis wechseln in<code>cd www/stoffpilz.ch</code>
 
 ### 2. Datenbank mit PHPmyAdmin sichern
