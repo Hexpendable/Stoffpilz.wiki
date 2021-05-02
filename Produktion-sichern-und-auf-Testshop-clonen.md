@@ -22,3 +22,7 @@ stoffp3_g4mbio > ShopDB.sql</code>
 Produktion verlassen:<code>exit</code><br>
 Login im Testsystem:<code>ssh ipavixos@waginet.ch</code><br>
 Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
+
+### 7. Sicherung entpacken und DB restoren
+<code>tar xvzf test/stoffpilz.tar.gz</code><br>
+<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4gxtestDB ipavixos_gambio < ShopDB.sql</code>
