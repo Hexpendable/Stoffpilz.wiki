@@ -1,7 +1,7 @@
 ### 1. Start SSH-Terminal Verbindung (PUTTY)
 <code>ssh stoffp3@stoffpilz.ch</code>
 (Passwort in Dashlane)<br>
-Verzeichnis wechseln zu<code>cd www/stoffpilz.ch</code>
+Verzeichnis wechseln:<code>cd www/stoffpilz.ch</code>
 
 ### 2. Datenbank mit PHPmyAdmin sichern
 <code>mysqldump --host stoffp3.mysql.db.internal -u stoffp3_g4mbio -pEI7EUEMQ<br>
