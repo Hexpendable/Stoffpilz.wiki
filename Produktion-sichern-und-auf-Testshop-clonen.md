@@ -13,4 +13,4 @@ stoffp3_g4mbio > ShopDB.sql</code>
 
 ### 4. Sicherungen ins Testsystem kopieren
 <code>scp Shop.tar.gz ipavixos@waginet.ch:www/waginet.ch/sp</code><br>
-(ShopDB.sql ist im Archiv enthalten und muss nicht separat kopiuert werden)
+(ShopDB.sql ist im Archiv enthalten und muss nicht separat kopiert werden)
