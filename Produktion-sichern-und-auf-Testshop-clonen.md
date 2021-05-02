@@ -38,4 +38,4 @@ Konfigurationsfiles anpassen:<code>./configupdate.sh</code>
 
 ### 10. Webshop nach Testshop kopieren beendet
 [[https://www.testshop.waginet.ch]]<br>
-Web-Shop im Gambio Admin Bereich wieder ''online'' setzen.
+Produktiver Web-Shop im Gambio Admin Bereich wieder ''online'' setzen.
