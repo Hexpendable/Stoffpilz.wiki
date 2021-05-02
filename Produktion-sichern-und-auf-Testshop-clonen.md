@@ -19,5 +19,5 @@ stoffp3_g4mbio > ShopDB.sql</code>
 (ShopDB.sql ist im Archiv enthalten und muss nicht separat kopiert werden)
 
 ### 6. SSH-Terminal Verbindung wechseln zum Testsystem
-Produktion verlassen:<code>exit</code>
+Produktion verlassen:<code>exit</code><br>
 Login im Testsystem:<code>ssh ipavixos@waginet.ch</code>
