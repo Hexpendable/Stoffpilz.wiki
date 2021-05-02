@@ -3,8 +3,8 @@
   (Passwort in Dashlane)
 
 ### 2. Datenbank mit PHPmyAdmin sichern
-* im Verzeichnis <code>www/stoffpilz.ch</code><br>
-<code>mysqldump --host stoffp3.mysql.db.internal -u stoffp3_g4mbio -pEI7EUEMQ<br>
+* im Verzeichnis <code>www/stoffpilz.ch<br>
+mysqldump --host stoffp3.mysql.db.internal -u stoffp3_g4mbio -pEI7EUEMQ<br>
 stoffp3 _g4mbio > test/stoffpilz.sql</code> 
 
 ### 3. Shopdaten mittels SSH-Terminal (PUTTY) sichern
