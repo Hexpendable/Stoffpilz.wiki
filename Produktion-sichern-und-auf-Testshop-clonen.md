@@ -32,5 +32,5 @@ Verzeichnis wechseln: <code>cd ..</code><br>
 Cache leeren:<code>./cc.sh</code><br>
 Konfigurationsfiles anpassen:<code>./configupdate.sh</code>
 
-### 9. Webshop für weitere Arbeiten anch Testshop kopiert
+### 9. Webshop nach Testshop kopieren beendet
 [[https://www.testshop.waginet.ch]]
