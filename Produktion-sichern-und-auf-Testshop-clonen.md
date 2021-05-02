@@ -18,6 +18,6 @@ stoffp3_g4mbio > ShopDB.sql</code>
 <code>scp Shop.tar.gz ipavixos@waginet.ch:www/waginet.ch/sp</code><br>
 (ShopDB.sql ist im Archiv enthalten und muss nicht separat kopiert werden)
 
-v### 6. SSH-Terminal Verbindung wechseln zum Testsystem
+### 6. SSH-Terminal Verbindung wechseln zum Testsystem
 Produktion verlassen:<code>exit</code>
 Login im Testsystem:<code>ssh ipavixos@waginet.ch</code>
