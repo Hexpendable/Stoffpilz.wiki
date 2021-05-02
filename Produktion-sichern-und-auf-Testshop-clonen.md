@@ -12,7 +12,7 @@ stoffp3_g4mbio > ShopDB.sql</code>
 
 ### 4. Alte Daten im Testsystem löschen
 <code>ssh ipavixos@waginet.ch rm -rf www/waginet.ch/sp/*</code><br>
-(ShopDB.sql ist im Archiv enthalten und muss nicht separat kopiert werden)
+(Verzeichnis wird komplett geleert)
 
 ### 5. Sicherungen ins Testsystem kopieren
 <code>scp Shop.tar.gz ipavixos@waginet.ch:www/waginet.ch/sp</code><br>
