@@ -30,4 +30,4 @@ Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 ### 8. Cache leeren und Konfiguration anpassen
 Verzeichnis wechseln: <code>cd ..</code><br>
 Cache leeren:<code>./cc.sh</code><br>
-Konfigurationsfiles anpassen:<code>./updateconfig.sh</code>
+Konfigurationsfiles anpassen:<code>./configupdate.sh</code>
