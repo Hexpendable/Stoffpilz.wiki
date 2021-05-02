@@ -28,5 +28,6 @@ Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code>
 
 ### 8. Cache leeren und Konfiguration anpassen
-Cache leeren:<code>../cc.sh</code><br>
-Konfigurationsfiles anpassen:<code>../updateconfig.sh</code>
+Verzeichnis wechseln: <code>cd ..</code>
+Cache leeren:<code>./cc.sh</code><br>
+Konfigurationsfiles anpassen:<code>./updateconfig.sh</code>
