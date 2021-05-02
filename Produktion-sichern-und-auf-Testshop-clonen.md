@@ -31,3 +31,6 @@ Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 Verzeichnis wechseln: <code>cd ..</code><br>
 Cache leeren:<code>./cc.sh</code><br>
 Konfigurationsfiles anpassen:<code>./configupdate.sh</code>
+
+### 9. Webshop erfolgreich kopiert
+[[https://www.testshop.waginet.ch]]
