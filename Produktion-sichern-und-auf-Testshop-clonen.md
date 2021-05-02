@@ -8,5 +8,4 @@
 stoffp3 _g4mbio > test/stoffpilz.sql</code> 
 
 ### 3. Shopdaten mittels SSH-Terminal (PUTTY) sichern
-* Im Verzeichnis <code>www/stoffpilz.ch/</code>: >> <code>tar cvzf Archiv.tar.gz *</code>
-* Archiv.tar.gz downloaden oder in Verzeichnis <code>www/test/</code> verschieben.
+<code>tar cvzf Archiv.tar.gz *</code>
