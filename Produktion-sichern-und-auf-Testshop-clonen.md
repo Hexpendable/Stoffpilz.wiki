@@ -34,7 +34,8 @@ Datenbank leeren und neu anlegen
 * <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio</code>
 * <code>DROP DATABASE ipavixos_gambio;</code>
 * <code>CREATE DATABASE ipavixos_gambio;</CODE>
-* <code>exit;</code><br>
+* <code>exit;</code>
+
 Datenbank restoren:
 * <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code>
 
