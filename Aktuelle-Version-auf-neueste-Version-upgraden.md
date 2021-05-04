@@ -16,8 +16,8 @@ Zum Schluss neue DB Struktur und Filesystem erneut sichern
 * <code>tar cvzf Shop.tar.gz *</code>
 
 Alle Files, ausser "Shop.tar.gz" löschen und Verzeichnis leeren
-* shopt -s extglob
-* rm -rf !("Shop.tar.gz")
+* <code>shopt -s extglob</code>
+* <code>rm -rf !("Shop.tar.gz")</code>
 
 Datenbank leeren (löschen und neu anlegen)
 
