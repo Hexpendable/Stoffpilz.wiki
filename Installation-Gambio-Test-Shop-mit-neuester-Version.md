@@ -2,3 +2,8 @@ Installations-Archiv (Vollversion) von [[https://www.gambio-support.de/de/versio
 
 Installation gemäss Installationsanleitung (PDF) aus dem Archiv durchführen.
 
+
+
+ Verzeichnis: /gambio_installer nach der Installation löschen!
+
+
