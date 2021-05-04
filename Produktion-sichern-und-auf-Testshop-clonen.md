@@ -29,12 +29,14 @@ Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 
 ### 8. Sicherung entpacken und DB restoren
 <code>tar xvzf Shop.tar.gz</code><br>
-Datenbank leeren:
+
+Datenbank leeren und neu anlegen
 * <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio</code>
 * <code>DROP DATABASE ipavixos_gambio;</code>
 * <code>CREATE DATABASE ipavixos_gambio;</CODE>
-* <code>exit;</code>
-<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code>
+* <code>exit;</code><br>
+Datenbank restoren:
+* <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code>
 
 ### 9. Cache leeren und Konfiguration anpassen
 Verzeichnis wechseln: <code>cd ..</code><br>
