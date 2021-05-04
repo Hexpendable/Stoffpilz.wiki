@@ -28,6 +28,7 @@ Login im Testsystem:<code>ssh ipavixos@waginet.ch</code><br>
 Verzeichnis wechseln:<code>cd www/waginet.ch/sp</code>
 
 ### 8. Sicherung entpacken und DB restoren
+Sicherung entpacken<br>
 <code>tar xvzf Shop.tar.gz</code><br>
 
 Datenbank leeren und neu anlegen<br>
