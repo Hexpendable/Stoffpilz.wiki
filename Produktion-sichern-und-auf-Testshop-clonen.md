@@ -32,7 +32,7 @@ Sicherung entpacken<br>
 <code>tar xvzf Shop.tar.gz</code><br>
 
 Datenbank leeren und neu anlegen<br>
-<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio</code><br>
+<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB</code><br>
 <code>DROP DATABASE ipavixos_gambio;</code><br>
 <code>CREATE DATABASE ipavixos_gambio;</CODE><br>
 <code>exit;</code><br>
