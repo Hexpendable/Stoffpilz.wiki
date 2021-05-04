@@ -20,7 +20,10 @@ Alle Files, ausser "Shop.tar.gz" löschen und Verzeichnis leeren
 * <code>rm -rf !("Shop.tar.gz")</code>
 
 Datenbank leeren (löschen und neu anlegen)
-
+* <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio</code><br>
+* <code>DROP DATABASE ipavixos_gambio;</code><br>
+* <code>CREATE DATABASE ipavixos_gambio;</CODE><br>
+* <code>exit;</code><br>
 
 
 
