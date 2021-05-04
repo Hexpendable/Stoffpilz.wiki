@@ -4,6 +4,6 @@ Installation gemäss Installationsanleitung (PDF) aus dem Archiv durchführen.
 
 
 
- Verzeichnis: /gambio_installer nach der Installation löschen!
+ Verzeichnis: <code>/gambio_installer</code> nach der Installation löschen!
 
 
