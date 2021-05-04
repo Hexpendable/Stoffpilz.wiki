@@ -2,5 +2,5 @@ Die hier beschriebenen Befehle werden zum Teil in einem Linux Terminal (bash) au
 
 * [[Produktion sichern und auf Testshop clonen]]
 
-* [[Upgrade aktuelle auf neueste Version]]
+* [[Aktuelle Version auf neueste Version upgraden]]
 * Dateien werden mit scp kopiert
