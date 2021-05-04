@@ -7,4 +7,22 @@ Den gesamten Inhalt des Verzeichnisses Dateien aus dem Verzeichnis Shopsystem mi
 (Vorhandene Dateien überschreiben)
 
 Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater]] starten.
+Es wird nur der erste Schritt durchgeführt (PDF Creator, Filemanager etc. werden nicht installiert).
+
+Zum Schluss neue DB Struktur und Filesystem erneut sichern
+* ssh ipavixos@waginet.ch
+* cd www/waginet.ch/sp
+* mysqldump --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio > ShopDB.sql
+* tar cvzf Shop.tar.gz *
+
+Alle Files, ausser "Shop.tar.gz" löschen und Verzeichnis leeren
+* shopt -s extglob
+* rm -rf !("Shop.tar.gz")
+
+Datenbank leeren (löschen und neu anlegen)
+
+
+
+
+
 
