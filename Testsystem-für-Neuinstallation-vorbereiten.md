@@ -15,7 +15,7 @@ Zum Schluss neue DB Struktur und Filesystem erneut sichern
 * <code>mysqldump --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio > ShopDB.sql</code>
 * <code>tar cvzf Shop.tar.gz *</code>
 
-Alle Files, ausser "Shop.tar.gz" löschen und Verzeichnis leeren
+Alle Files (ausser _Shop.tar.gz_) löschen und Verzeichnis leeren
 * <code>shopt -s extglob</code>
 * <code>rm -rf !("Shop.tar.gz")</code>
 
