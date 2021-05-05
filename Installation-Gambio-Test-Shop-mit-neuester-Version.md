@@ -21,6 +21,6 @@ Testshop _**Offline**_ setzen.
 ### 4. Bilder und Shopdaten restoren
 <code>tar xvzf Shop.tar.gz images/</code><br>
 <code>tar xvzf Shop.tar.gz media/content/AGB.pdf</code><br>
-<code>tar xvzf Shop.tar.gz uploads/attachments/*.pdf</code><br>
-<code>tar xvzf Shop.tar.gz export/invoice/*.pdf</code><br>
-<code>tar xvzf Shop.tar.gz export/packingslip/*.pdf</code><br>
+<code>tar xvzf Shop.tar.gz uploads/attachments/\*.pdf</code><br>
+<code>tar xvzf Shop.tar.gz export/invoice/\*.pdf</code><br>
+<code>tar xvzf Shop.tar.gz export/packingslip/\*.pdf</code><br>
