@@ -8,7 +8,7 @@ Den gesamten Inhalt des Verzeichnisses Dateien aus dem Verzeichnis Shopsystem mi
 
 Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater{:target="_blank"}]] starten.
 
-[[https://testshop.waginet.ch/gambio_updater](https://testshop.waginet.ch/gambio_updater){:target="_blank"}
+[https://testshop.waginet.ch/gambio_updater](https://testshop.waginet.ch/gambio_updater){:target="_blank"}
 
 Es wird nur der erste Schritt aus der Installationsanleitung durchgeführt.<br>
 (PDF Creator, Filemanager etc. werden nicht installiert).
