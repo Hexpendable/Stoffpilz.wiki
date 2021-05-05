@@ -15,4 +15,4 @@ Testshop _**Offline**_ setzen.
 <code>rm -rf gambio_installer</code><br>
 
 ### 3. Datenbank Sicherung entpacken und DB restoren
-<code>tar </code><br>
+<code>tar xvzf Shop.tar.gz ShopDB.sql</code><br>
