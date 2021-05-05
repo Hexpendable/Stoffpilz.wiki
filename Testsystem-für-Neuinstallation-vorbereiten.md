@@ -10,6 +10,8 @@ Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater]] starten.
 
 [https://testshop.waginet.ch/gambio_updater](https://testshop.waginet.ch/gambio_updater{:target="_blank"})
 
+[Text to display](link){:target="_blank"}
+
 Es wird nur der erste Schritt aus der Installationsanleitung durchgeführt.<br>
 (PDF Creator, Filemanager etc. werden nicht installiert).
 
