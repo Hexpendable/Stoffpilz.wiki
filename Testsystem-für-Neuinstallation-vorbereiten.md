@@ -7,7 +7,7 @@ Den gesamten Inhalt des Verzeichnisses Dateien aus dem Verzeichnis Shopsystem mi
 (Vorhandene Dateien überschreiben)
 
 Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater]] starten.
-Es wird nur der erste Schritt durchgeführt.<br>
+Es wird nur der erste Schritt aus der Installationsanleitung durchgeführt.<br>
 (PDF Creator, Filemanager etc. werden nicht installiert).
 
 Zum Schluss neue DB Struktur und Filesystem erneut sichern
