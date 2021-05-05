@@ -16,3 +16,4 @@ Testshop _**Offline**_ setzen.
 
 ### 3. Datenbank Sicherung entpacken und DB restoren
 <code>tar xvzf Shop.tar.gz ShopDB.sql</code><br>
+<code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code><br>
