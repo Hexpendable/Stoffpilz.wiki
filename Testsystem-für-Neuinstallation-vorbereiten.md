@@ -6,7 +6,7 @@ Dazu wird das entsprechende Update-Paket von [[https://www.gambio-support.de/de/
 Den gesamten Inhalt des Verzeichnisses Dateien aus dem Verzeichnis Shopsystem mit WinSCP oder FileZilla per sFTP in das Hauptverzeichnis des Shops laden.
 (Vorhandene Dateien überschreiben)
 
-Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater]]{:target="_blank"} starten.
+Update-Vorgang mit [[https://testshop.waginet.ch/gambio_updater]{:target="_blank"}] starten.
 Es wird nur der erste Schritt aus der Installationsanleitung durchgeführt.<br>
 (PDF Creator, Filemanager etc. werden nicht installiert).
 
