@@ -19,8 +19,14 @@ Testshop _**Offline**_ setzen.
 <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code><br>
 
 ### 4. Bilder und Shopdaten restoren
-Shop-Bilder: <code>tar xvzf Shop.tar.gz images/</code><br>
-Aktuelle AGB's: <code>tar xvzf Shop.tar.gz media/content/AGB.pdf</code><br>
-E-Mail Attachments: <code>tar xvzf Shop.tar.gz uploads/attachments/\*.pdf</code><br>
-Rechnungen: <code>tar xvzf Shop.tar.gz export/invoice/\*.pdf</code><br>
-Lieferscheine: <code>tar xvzf Shop.tar.gz export/packingslip/\*.pdf</code><br>
+_Shop-Bilder: _<code>tar xvzf Shop.tar.gz images/</code><br>
+_Aktuelle AGB's: _<code>tar xvzf Shop.tar.gz media/content/AGB.pdf</code><br>
+_E-Mail Attachments: _<code>tar xvzf Shop.tar.gz uploads/attachments/\*.pdf</code><br>
+_Rechnungen: _<code>tar xvzf Shop.tar.gz export/invoice/\*.pdf</code><br>
+_Lieferscheine: _<code>tar xvzf Shop.tar.gz export/packingslip/\*.pdf</code><br>
+
+### 5. Konfigurationsdateien auf ReadOnly setzen
+<code>chmod 444 admin/includes/configure.org.php</code><br>
+<code>chmod 444 admin/includes/configure.php</code><br>
+<code>chmod 444 includes/configure.org.php</code><br>
+<code>chmod 444 includes/configure.php</code><br>
