@@ -13,6 +13,7 @@ Testshop _**Offline**_ setzen.
 <code>cd www/waginet.ch/sp</code><br>
 
 
- Verzeichnis: <code>/gambio_installer</code> nach der Installation löschen!
+### 2. Installationsverzeichnis löschen
+<code>rm -rf gambio_installer</code><br>
 
 
