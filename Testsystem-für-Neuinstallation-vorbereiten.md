@@ -13,8 +13,8 @@ Es wird nur der erste Schritt aus der Installationsanleitung durchgeführt.<br>
 
 Zum Schluss neue DB Struktur und Filesystem erneut sichern
 * <code>ssh ipavixos@waginet.ch</code>
-* <code>rm -f Shop.tar.gz ShopDB.sql</code>
 * <code>cd www/waginet.ch/sp</code>
+* <code>rm -f Shop.tar.gz ShopDB.sql</code>
 * <code>mysqldump --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio > ShopDB.sql</code>
 * <code>tar cvzf Shop.tar.gz *</code>
 
