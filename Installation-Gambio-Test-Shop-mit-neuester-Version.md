@@ -19,8 +19,8 @@ Testshop _**Offline**_ setzen.
 <code>mysql --host ipavixos.mysql.db.internal -u ipavixos_gambio -pP@ss4GambioDB ipavixos_gambio < ShopDB.sql</code><br>
 
 ### 4. Bilder und Shopdaten restoren
-<code>tar xvzf Shop.tar.gz images/</code><br>
-<code>tar xvzf Shop.tar.gz media/content/AGB.pdf</code><br>
-<code>tar xvzf Shop.tar.gz uploads/attachments/\*.pdf</code><br>
-<code>tar xvzf Shop.tar.gz export/invoice/\*.pdf</code><br>
-<code>tar xvzf Shop.tar.gz export/packingslip/\*.pdf</code><br>
+Shop-Bilder: <code>tar xvzf Shop.tar.gz images/</code><br>
+Aktuelle AGB's: <code>tar xvzf Shop.tar.gz media/content/AGB.pdf</code><br>
+E-Mail Attachments: <code>tar xvzf Shop.tar.gz uploads/attachments/\*.pdf</code><br>
+Rechnungen: <code>tar xvzf Shop.tar.gz export/invoice/\*.pdf</code><br>
+Lieferscheine: <code>tar xvzf Shop.tar.gz export/packingslip/\*.pdf</code><br>
