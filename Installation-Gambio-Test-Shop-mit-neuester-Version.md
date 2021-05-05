@@ -5,6 +5,7 @@ Installation gemäss Installationsanleitung (PDF) aus dem Archiv durchführen.
 
 Kontrolle: [[https://testshop.waginet.ch]]
 
+Testshop _*Offline*_ setzen.
 
 
  Verzeichnis: <code>/gambio_installer</code> nach der Installation löschen!
