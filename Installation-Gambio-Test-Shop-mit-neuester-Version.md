@@ -8,6 +8,11 @@ Kontrolle: [[https://testshop.waginet.ch]]
 Testshop _**Offline**_ setzen.
 
 
+### 1. SSH-Session zum Testshop öffnen und ins Hauptverzeichnis wechseln
+<code>ssh ipavixos@waginet.ch</code><br>
+<code>cd www/waginet.ch/sp</code><br>
+
+
  Verzeichnis: <code>/gambio_installer</code> nach der Installation löschen!
 
 
