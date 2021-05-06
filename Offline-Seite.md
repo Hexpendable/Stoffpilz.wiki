@@ -1,18 +1,18 @@
 `<div style="background-color: #fff;">`<br>
 `	<center><img alt="" src="/images/logos/stoffpilz_header_logo.jpg" style="width: 80%;" />`<br>
 `	<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>`<br>
-``<br>
+` `<br>
 `	<p>`<br>
 `		&nbsp;`<br>
 `	</p>`<br>
-``<br>
+` `<br>
 `	<div width_80="">`<br>
 `		<img alt="" src="images/image/Strassensperrung_01.jpg" style="width: 30%;" />&nbsp; <a href="login_admin.php"> <img alt=""`<br>
 `src="images/image/animiertes-bau-gif-5.gif" style="width: 20%" /> </a>&nbsp; <img alt="" src="images/image/Strassensperrung_02.jpg"`<br>
 `style="width: 30%;" />`<br>
 `	</div>`<br>
 `	</center>`<br>
-``<br>
+` `<br>
 `	<p style="text-align: center;">`<br>
 `		<font face="Arial" size="+2">Wegen&nbsp;Wartungsarbeiten steht Ihnen unser Shop momentan&nbsp;`<br>
 `               nicht zur Verf&uuml;gung.<br/>`<br>
