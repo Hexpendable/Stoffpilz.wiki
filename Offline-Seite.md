@@ -19,7 +19,7 @@
 		Besten Dank f&uuml;r Ihr Verst&auml;ndnis!</font><br />
 		&nbsp;
 	</p>
-	`<!--
+	<!--
 <p style="text-align: center;">
 	<strong><font face="Arial" size="+1">Vorausichtliche Dauer:</font><br />
 	<font face="Arial" size="+2">Sonntag, 18.11.2018<br />
