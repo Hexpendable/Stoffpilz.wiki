@@ -1,4 +1,4 @@
-[Testfile](files/path/to/file "ALT TEXT")
+[Testfile](files/gitupdate.sh "TEST-FILE")
 
 
 `<div style="background-color: #fff;">`<br>
