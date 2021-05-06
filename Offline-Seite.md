@@ -1,3 +1,4 @@
+<pre>
 `<div style="background-color: #fff;">`<br>
 `	<center><img alt="" src="/images/logos/stoffpilz_header_logo.jpg" style="width: 80%;" />`<br>
 `	<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>`<br>
@@ -28,3 +29,4 @@
 `</p>`<br>
 `-->`<br>
 `</div>`<br>
+</pre>
