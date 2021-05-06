@@ -1,4 +1,4 @@
-[Testfile](https://github.com/Hexpendable/Stoffpilz/blob/master/gitupdate.sh "TEST-FILE")
+[Testfile](files/blob/master/gitupdate.sh "TEST-FILE")
 
 
 `<div style="background-color: #fff;">`<br>
