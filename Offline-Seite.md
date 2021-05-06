@@ -7,7 +7,9 @@
 	`</p>`
 
 	`<div width_80="">`
-		`<img alt="" src="images/image/Strassensperrung_01.jpg" style="width: 30%;" />&nbsp; <a href="login_admin.php"> <img alt="" src="images/image/animiertes-bau-gif-5.gif" style="width: 20%" /> </a>&nbsp; <img alt="" src="images/image/Strassensperrung_02.jpg" style="width: 30%;" />`
+		`<img alt="" src="images/image/Strassensperrung_01.jpg" style="width: 30%;" />&nbsp;`
+                `<a href="login_admin.php"><img alt="" src="images/image/animiertes-bau-gif-5.gif" style="width: 20%" /> </a>&nbsp;`
+                <img alt="" src="images/image/Strassensperrung_02.jpg" style="width: 30%;" />`
 	`</div>`
 	`</center>`
 
