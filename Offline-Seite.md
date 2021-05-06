@@ -14,7 +14,8 @@
 `	</center>`
 ``
 `	<p style="text-align: center;">`
-`		<font face="Arial" size="+2">Wegen&nbsp;Wartungsarbeiten steht Ihnen unser Shop momentan&nbsp;nicht zur Verf&uuml;gung.<br/>`
+`		<font face="Arial" size="+2">Wegen&nbsp;Wartungsarbeiten steht Ihnen unser Shop momentan&nbsp;`
+`               nicht zur Verf&uuml;gung.<br/>`
 `		Bitte versuchen Sie es zu einem sp&auml;teren Zeitpunkt noch einmal.<br />`
 `		Besten Dank f&uuml;r Ihr Verst&auml;ndnis!</font><br />`
 `		&nbsp;`
