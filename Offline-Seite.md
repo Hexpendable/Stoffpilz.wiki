@@ -1,4 +1,4 @@
-`<div style="background-color: #fff;">
+<code><div style="background-color: #fff;">
 	<center><img alt="" src="/images/logos/stoffpilz_header_logo.jpg" style="width: 80%;" />
 	<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>
 
@@ -26,4 +26,4 @@
 	10:00h bis 18:00h</font></strong>
 </p>
 -->
-</div>`
+</div></code>
