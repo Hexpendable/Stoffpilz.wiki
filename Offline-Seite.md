@@ -1,6 +1,6 @@
 <div style="background-color: #fff;">
 	<center><img alt="" src="/images/logos/stoffpilz_header_logo.jpg" style="width: 80%;" />
-	<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>
+	`<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>`
 	<p>
 		&nbsp;
 	</p>
