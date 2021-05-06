@@ -5,3 +5,5 @@ Die hier beschriebenen Befehle werden zum Teil in einem Linux Terminal (bash) au
 * [[Testsystem für Neuinstallation vorbereiten]]
 
 * [[Installation Gambio Test-Shop mit neuester Version]]
+
+* [[Anpassungen am Test-Shop]]
