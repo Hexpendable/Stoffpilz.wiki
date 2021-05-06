@@ -1,10 +1,9 @@
-<code>
 <div style="background-color: #fff;">
 	<center><img alt="" src="/images/logos/stoffpilz_header_logo.jpg" style="width: 80%;" />
 	<h1 style="border-bottom-style: none;">Wir arbeiten daran ..</h1>
 
 	<p>
-		&nbsp;
+		&nbsp;https://github.com/Hexpendable/Stoffpilz/wiki/Offline-Seite/_edit
 	</p>
 
 	<div width_80="">
@@ -26,4 +25,3 @@
 </p>
 -->
 </div>
-</code>
